@@ -1,5 +1,5 @@
 local shared = require("nvim-treesitter-textobjects.shared")
-local configs = require("nvim-treesitter.configs")
+local configs = require("nvim-treesitter-textobject.config")
 
 local function is_in_comment_block(query_string)
 	local lookahead = configs.get_module("textobjects.select").lookahead
