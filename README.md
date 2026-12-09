@@ -1,6 +1,4 @@
 # cmp-doxygen
->[!CAUTION]
->This is WIP it is not working yet
 
 >[!IMPORTANT]
 >This is an updated version of [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen) in order to work with the main branch of [nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects).
